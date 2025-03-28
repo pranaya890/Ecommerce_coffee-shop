@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+    <!-- Box 1 -->
+    <div style="width: 48%; border: 2px solid black; padding: 10px; margin-bottom: 10px;">
+        <img src="https://images.pexels.com/photos/683039/pexels-photo-683039.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Kamalbinayak" style="width: 100%; height: auto; border-bottom: 2px solid black; padding-bottom: 10px;">
+        <h3 style="font-size: 17px; font-weight: 600; letter-spacing: 0px; text-transform: none;">
+            <a href="https://himalayanjava.com/locations/battisputali/" style="text-decoration: none; color: black;">Kamalbinayak, Bhaktapur</a>
+        </h3>
+    </div>
+    
+    <!-- Box 2 -->
+    <div style="width: 48%; border: 2px solid black; padding: 10px; margin-bottom: 10px;">
+        <img src="https://images.pexels.com/photos/887723/pexels-photo-887723.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Naxal" style="width: 100%; height: auto; border-bottom: 2px solid black; padding-bottom: 10px;">
+        <h3 style="font-size: 17px; font-weight: 600; letter-spacing: 0px; text-transform: none;">
+            <a href="https://maps.app.goo.gl/tt8hZsFGZyj98A54A" style="text-decoration: none; color: black;">Naxal, Kathmandu</a>
+        </h3>
+    </div>
+
+    <!-- Box 3 -->
+    <div style="width: 48%; border: 2px solid black; padding: 10px;">
+        <img src="https://images.pexels.com/photos/2159074/pexels-photo-2159074.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Bhadrapur" style="width: 100%; height: auto; border-bottom: 2px solid black; padding-bottom: 10px;">
+        <h3 style="font-size: 17px; font-weight: 600; letter-spacing: 0px; text-transform: none;">
+            <a href="https://maps.app.goo.gl/yJYFqKCPwJvAWKzh8" style="text-decoration: none; color: black;">Bhadrapur, Jhapa</a>
+        </h3>
+    </div>
+    
+    <!-- Box 4 -->
+    <div style="width: 48%; border: 2px solid black; padding: 10px;">
+        <img src="https://images.pexels.com/photos/1855214/pexels-photo-1855214.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Patan" style="width: 100%; height: auto; border-bottom: 2px solid black; padding-bottom: 10px;">
+        <h3 style="font-size: 17px; font-weight: 600; letter-spacing: 0px; text-transform: none;">
+            <a href="https://maps.app.goo.gl/ncgC4bE2khoMfHT3A" style="text-decoration: none; color: black;">Patan, Lalitpur</a>
+        </h3>
+    </div>
+</div>
+
+{% endblock %}
+
+<style>
+    /* Row for holding two boxes */
+    .location-row {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+    }
+
+    /* Styling for each location box */
+    .location-box {
+        width: 48%; /* Each box takes up 48% of the width */
+        padding: 20px;
+        border: 2px solid black; /* Border around each box */
+        border-radius: 8px;
+        text-align: center;
+    }
+
+    /* Divider between the two boxes */
+    .divider {
+        width: 2px; /* Vertical line's width */
+        background-color: black; /* Color of the vertical line */
+        height: 100%; /* Height of the divider line */
+    }
+</style>

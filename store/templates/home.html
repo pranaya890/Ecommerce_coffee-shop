@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% block content %}
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Coffee beyond boundaries</h1>
+            <div class="buttons">
+                <a href="{% url 'homepage' %}" class="btn btn-primary btn-orange">Products</a>
+                <a href="{% url 'services' %}" class="btn btn-primary btn-orange">Services</a>
+                <a href="{% url 'locations' %}" class="btn btn-primary btn-orange">Locations</a>
+            </div>
+        </div>
+    </header>
+    <body style="font-family: Arial, sans-serif; background-color: #f4f4f4; color: #333; padding: 20px;">
+        <header style="text-align: center; margin-bottom: 20px;">
+            <h1 style="font-size: 36px; color: #6f4f37;">Welcome to Rakura Coffee</h1>
+            <p style="font-size: 18px; color: #6f4f37;">Where every cup tells a story.</p>
+        </header>
+    
+        <section style="display: flex; justify-content: center; margin-bottom: 40px;">
+            <div style="width: 45%; padding: 20px; background-color: #d1b29a; border-radius: 8px; margin-right: 20px;">
+                <h2 style="font-size: 28px; color: #6f4f37;">About Our Coffee</h2>
+                <p style="font-size: 16px; color: #5a4e42;">
+                    At Rakura Coffee, we bring you the finest beans from around the world. From rich dark roasts to light, flavorful blends, our coffee is made with passion and precision.
+                </p>
+            </div>
+    
+            <div style="width: 45%; padding: 20px; background-color: #c49d73; border-radius: 8px;">
+                <h2 style="font-size: 28px; color: #6f4f37;">Our Story</h2>
+                <p style="font-size: 16px; color: #5a4e42;">
+                    Established in the heart of the coffee culture, Rakura Coffee is committed to serving the best brewed coffee, with a focus on quality and sustainability. Join us for a cup that will take you to new heights of flavor.
+                </p>
+            </div>
+        </section>
+    </body>
+
+    
+    <style>
+      .hero {
+        background-image: url('https://images.pexels.com/photos/1695052/pexels-photo-1695052.jpeg?auto=compress&cs=tinysrgb&w=600'); /* Add your online image URL here */
+        background-size: cover; /* Ensures the image covers the entire area */
+        background-position: center; /* Centers the image */
+        height: 100vh; /* Full height of the screen */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+        position: relative;
+        }
+
+        .hero-content {
+            z-index: 2;
+        }
+
+        .hero h1, .hero h2 {
+            margin: 0;
+            font-size: 3rem;
+        }
+
+        .hero .buttons {
+            margin-top: 20px;
+        }
+
+        .hero .btn {
+            margin: 10px;
+        }
+        .btn-orange {
+            background-color: rgb(252, 101, 0);
+            border-color: rgb(252, 101, 0);
+        }
+
+    </style>
+{% endblock %}
+
+
+
